@@ -2,7 +2,7 @@
 
 [![Awesome](https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jc4xtF58Ve)
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Privacy-Safe-Data-Clean-Rooms?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Privacy-Safe-Data-Clean-Rooms/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Privacy-Safe-Data-Clean-Rooms?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Privacy-Safe-Data-Clean-Rooms/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Privacy-Safe-Data-Clean-Rooms?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Privacy-Safe-Data-Clean-Rooms/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 [![Last Updated](https://img.shields.io/badge/Last%20Updated-December%202026-blue?style=flat-square)](https://github.com/ishandutta2007/Awesome-Privacy-Safe-Data-Clean-Rooms/commits/main)
@@ -56,7 +56,7 @@ The **data clean room market** is estimated at **$1.2B–$1.5B (2024)** and proj
 
 ## Open-Source GitHub Projects 💻
 
-| Stars | Project | Description | Language | License | Last Updated |
+| GitHub_Stars | Project | Description | Language | License | Last Updated |
 |-------|---------|-------------|----------|---------|--------------|
 | [![PrivacyGo Stars](https://img.shields.io/github/stars/tiktok-privacy-innovation/PrivacyGo-DataCleanRoom?style=social)](https://github.com/tiktok-privacy-innovation/PrivacyGo-DataCleanRoom/stargazers) | **[PrivacyGo-DataCleanRoom (TikTok)](https://github.com/tiktok-privacy-innovation/PrivacyGo-DataCleanRoom)** | TEE-based framework for building/deploying data collaboration to the cloud. Most direct open-source clean room framework. | Go, Python | Apache-2.0 | 2024 |
 | [![DEPA Stars](https://img.shields.io/github/stars/iSPIRT/DEPA-Private-Inferencing?style=social)](https://github.com/iSPIRT/DEPA-Private-Inferencing/stargazers) | **[DEPA Private Inferencing (iSPIRT)](https://github.com/iSPIRT/DEPA-Private-Inferencing)** | Confidential Clean Rooms stack on hardware TEEs (Intel/AMD/ARM CPUs, NVIDIA GPUs). Stateless AI inference, neutral KMS (Samyog SRO). | Go, Rust, Python | Apache-2.0 | 2024 |
@@ -69,7 +69,7 @@ The **data clean room market** is estimated at **$1.2B–$1.5B (2024)** and proj
 | [![BlindAI Stars](https://img.shields.io/github/stars/mithril-security/blindai?style=social)](https://github.com/mithril-security/blindai/stargazers) | **[BlindAI (Mithril Security)](https://github.com/mithril-security/blindai)** | Confidential AI inference server using Intel SGX. Deploy models in clean rooms without exposing data. | Rust, Python | Apache-2.0 | 2024 |
 | [![Oasis Stars](https://img.shields.io/github/stars/oasisprotocol/oasis-core?style=social)](https://github.com/oasisprotocol/oasis-core/stargazers) | **[Oasis Core](https://github.com/oasisprotocol/oasis-core)** | Confidential compute blockchain with TEE runtime. Enables on-chain clean rooms with privacy. | Go, Rust | Apache-2.0 | 2024 |
 
-> **Note**: Star counts are live via badges. Sorted by stars (descending) as of Dec 2026. Projects with <500 stars omitted for brevity.
+> **Note**: Stars_Counts are live via badges. Sorted by GitHub_Stars (descending) as of Dec 2026. Projects with <500 GitHub_Stars omitted for brevity.
 
 ### Additional Open-Source Building Blocks 🧱
 
